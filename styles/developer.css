@@ -69,7 +69,7 @@ main > section {
 }
 .brand{
     font-weight: 700;
-    font-size: 3rem;
+    font-size: 2rem;
 }
 
 .nav-item{
@@ -252,8 +252,7 @@ border-radius: 8px;
 
 /* responsive part  */
 
-@media screen and (max-width: 576px) {
-    .navber, 
+@media screen and (max-width: 576px) { 
     .nav-links, 
     .teams,
     .features{
